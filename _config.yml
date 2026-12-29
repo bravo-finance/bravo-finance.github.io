@@ -1,0 +1,6 @@
+title: "브라보금융"
+lang: ko
+theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
